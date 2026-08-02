@@ -40,19 +40,23 @@ const marketplaces = [
 export default function MarketplaceGrid() {
   return (
     <section className="max-w-7xl mx-auto py-16 px-8">
-      <h2 className="text-4xl font-bold mb-10">
-        Shop From Asia&apos;s Biggest Marketplaces
-      </h2>
+      <h2 className="text-4xl font-bold">
+  Shop From Asia&apos;s Biggest Marketplaces
+</h2>
+
+<p className="text-gray-500 mt-3 mb-10">
+  Discover millions of products from trusted marketplaces across Asia.
+</p>
 
       <div className="grid md:grid-cols-3 gap-8">
         {marketplaces.map((market) => (
           <div
             key={market.name}
-            className="rounded-2xl border bg-white shadow-lg hover:shadow-xl transition p-8"
+            className="rounded-2xl border bg-white shadow-lg hover:shadow-2xl hover:-translate-y-3 hover:scale-105 transition-all duration-300 p-8 cursor-pointer"
           >
-            <h3 className="text-2xl font-bold">
-              {market.name}
-            </h3>
+           <span className="inline-block mt-2 bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">
+  Trusted Marketplace
+</span>
 
             <p className="mt-2 text-gray-600">
               {market.country}
@@ -66,8 +70,8 @@ export default function MarketplaceGrid() {
               {market.description}
             </p>
 
-            <button className="mt-6 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg">
-              Browse Products
+            <button className="mt-6 bg-blue-600 hover:bg-blue-700 hover:scale-105 transition-all duration-300 text-white px-6 py-3 rounded-lg font-semibold">
+              Browse Products →
             </button>
           </div>
         ))}
