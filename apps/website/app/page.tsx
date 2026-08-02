@@ -1,12 +1,9 @@
+import Navbar from "../components/Navbar";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-gray-100">
-      <header className="bg-blue-600 text-white p-6 shadow-lg">
-        <h1 className="text-4xl font-bold">AsiaMall SG</h1>
-        <p className="mt-2 text-lg">
-          Your Gateway to Shopping from Asia
-        </p>
-      </header>
+      <Navbar />
 
       <section className="max-w-6xl mx-auto p-10">
         <h2 className="text-3xl font-bold mb-4">
