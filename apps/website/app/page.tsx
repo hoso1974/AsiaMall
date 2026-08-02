@@ -1,28 +1,28 @@
-import Navbar from "../components/Navbar";
-
-export default function Home() {
+export default function Hero() {
   return (
-    <main className="min-h-screen bg-gray-100">
-      <Navbar />
+    <section className="bg-gradient-to-r from-blue-700 to-indigo-600 text-white">
+      <div className="max-w-7xl mx-auto px-8 py-24">
 
-      <section className="max-w-6xl mx-auto p-10">
-        <h2 className="text-3xl font-bold mb-4">
-          Welcome!
-        </h2>
+        <h1 className="text-6xl font-extrabold">
+          Shop Across Asia
+        </h1>
 
-        <p className="text-lg text-gray-700">
-          AsiaMall SG is currently under development.
+        <p className="mt-6 text-xl max-w-3xl text-blue-100">
+          Buy directly from Taobao, 1688, Tmall, JD.com,
+          Rakuten Japan, Coupang Korea and many more.
         </p>
 
-        <p className="mt-4 text-gray-700">
-          Soon you'll be able to browse products from multiple Asian marketplaces,
-          place orders, and enjoy a seamless shopping experience.
-        </p>
+        <div className="mt-10 flex gap-4">
+          <button className="bg-white text-blue-700 px-8 py-4 rounded-xl font-semibold hover:bg-gray-100 transition">
+            Start Shopping
+          </button>
 
-        <button className="mt-8 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg">
-          Coming Soon
-        </button>
-      </section>
-    </main>
+          <button className="border border-white px-8 py-4 rounded-xl hover:bg-white hover:text-blue-700 transition">
+            Learn More
+          </button>
+        </div>
+
+      </div>
+    </section>
   );
 }
