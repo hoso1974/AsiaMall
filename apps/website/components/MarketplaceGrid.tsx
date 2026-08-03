@@ -48,12 +48,15 @@ export default function MarketplaceGrid() {
   Discover millions of products from trusted marketplaces across Asia.
 </p>
 
-      <div className="grid md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
         {marketplaces.map((market) => (
           <div
-            key={market.name}
-            className="rounded-2xl border bg-white shadow-lg hover:shadow-2xl hover:-translate-y-3 hover:scale-105 transition-all duration-300 p-8 cursor-pointer"
-          >
+  key={market.name}
+  className="rounded-2xl border bg-white shadow-lg hover:shadow-2xl hover:-translate-y-3 hover:scale-105 transition-all duration-300 p-8 cursor-pointer flex flex-col"
+>
+           <h3 className="text-2xl font-bold">
+  {market.name}
+</h3>
            <span className="inline-block mt-2 bg-green-100 text-green-700 text-xs font-semibold px-3 py-1 rounded-full">
   Trusted Marketplace
 </span>
@@ -66,9 +69,9 @@ export default function MarketplaceGrid() {
               {market.products}
             </p>
 
-            <p className="mt-3 text-gray-500">
-              {market.description}
-            </p>
+            <p className="mt-3 text-gray-500 flex-grow">
+  {market.description}
+</p>
 
             <button className="mt-6 bg-blue-600 hover:bg-blue-700 hover:scale-105 transition-all duration-300 text-white px-6 py-3 rounded-lg font-semibold">
               Browse Products →
